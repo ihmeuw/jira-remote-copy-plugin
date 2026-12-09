@@ -23,6 +23,9 @@
         <method>com.atlassian.cpji.action.MissingFieldPermissionDescription#getFieldName()</method>
         <method>com.atlassian.cpji.action.MissingFieldPermissionDescription#getValidationMessage()</method>
         <method>com.atlassian.cpji.action.MissingFieldPermissionDescription#getUnmappedValues()</method>
+        <method>com.atlassian.cpji.action.CopyIssueToInstanceAction#remoteIssueLink()</method>
+        <method>com.atlassian.cpji.action.CopyIssueToInstanceAction#getFieldHtml(com.atlassian.cpji.action.MissingFieldPermissionDescription)</method>
+        <method>webwork.action.ActionSupport#invalidInput()</method>
     </velocity-allowlist>
 
     <web-item key="remote-copy" i18n-name-key="cpji.operation.name" name="Copy this issue" section="operations-operations" weight="20">
